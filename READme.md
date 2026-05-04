@@ -8,11 +8,11 @@ LSB steganography works by modifying the least significant bits of pixel values 
 
 ⭐ Features
 
-🔒 Encode secret message into an image
-🔓 Decode hidden message from stego image
-🖼️ Supports BMP (lossless format)
-⚡ Fast and efficient implementation in C
-💻 Command-line interface
+- 🔒 Encode secret message into an image
+- 🔓 Decode hidden message from stego image
+- 🖼️ Supports BMP (lossless format)
+- ⚡ Fast and efficient implementation in C
+- 💻 Command-line interface
 
 🛠️ Technologies Used
 
@@ -27,25 +27,25 @@ LSB steganography works by modifying the least significant bits of pixel values 
 LSB-Image-Steganography
 
 - Source files:
-  ├── main.c 
-  ├── encode.c   
-  └── decode.c 
+- ├── main.c 
+- ├── encode.c   
+- └── decode.c 
 
 - Header files: 
-  ├── encode.h 
-  ├── decode.h   
-  ├── common.h   
-  └── types.h
+- ├── encode.h 
+- ├── decode.h   
+- ├── common.h   
+- └── types.h
 
 - Input:  
-  └── beautiful.bmp 
+- └── beautiful.bmp 
 
 - Output:    
-  └── stego.bmp
+- └── stego.bmp
 
 - Data:
-  ├── secret.txt  
-  └── decoded.txt
+- ├── secret.txt  
+- └── decoded.txt
 
 
 ⚙️ How It Works
